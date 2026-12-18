@@ -1,4 +1,4 @@
-# Hello, I'm Lanksman! 👋
+# Hello, I'm Alex! 👋
 
 ### Mechatronics Engineering Student | Robotics & Automation | Embedded Systems
 
